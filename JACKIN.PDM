@@ -1,0 +1,292 @@
+[Root]
+Most Recent Package=JACKIN SETUP
+
+
+[Package|JACKIN SETUP|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package
+
+[Package|JACKIN SETUP|Configure DAO ISAMs]
+Applicable=Yes
+Jet 2.x=No
+
+[Package|JACKIN SETUP|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|JACKIN SETUP|Files Found]
+
+[Package|JACKIN SETUP|Files Released]
+JACKIN取扱説明書.pdf=
+jkdata.crd=
+jackin取扱説明書（ユーザーモード）ver656.pdf=
+jackin取扱説明書（リプレックス草津）ver638.pdf=
+jackin取説ver624＿20180219.pdf=
+jackin取説ver606＿20150610.pdf=
+サンプル.crd=
+
+[Package|JACKIN SETUP|Missing Dependency Information]
+
+[Package|JACKIN SETUP|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\scrrun.dll=
+
+[Package|JACKIN SETUP|Files Added]
+c:\documents and settings\prime xp\my documents\jackin\program\ver6.5.8\jackin取扱説明書（ユーザーモード）ver656.pdf=
+
+[Package|JACKIN SETUP|Files Removed]
+c:\documents and settings\prime xp\my documents\jackin2013\program\ver6.0.7\sample\サンプル.crd=
+c:\documents and settings\prime xp\my documents\jackin2013\program\ver6.0.7\jackin取説ver606＿20150610.pdf=
+c:\documents and settings\prime xp\my documents\jackin2013\program\ver6.2.4\package用jkdata\jkdata.crd=
+c:\documents and settings\prime xp\my documents\jackin2013\取扱説明書\jackin取扱説明書（リプレックス草津）ver638.pdf=
+c:\documents and settings\prime xp\my documents\jackin2013\program\ver6.2.4\jackin取説ver624＿20180219.pdf=
+
+[Package|JACKIN SETUP|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6JP.DLL=Yes
+C:\Program Files\Common Files\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\MSJET35.DLL=Yes
+C:\WINDOWS\system32\MSJTER35.DLL=Yes
+C:\WINDOWS\system32\MSJINT35.DLL=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\MSRD2X35.DLL=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\COMDLG32.OCX=Yes
+C:\WINDOWS\system32\CMDLGJP.DLL=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\TABCTJP.DLL=Yes
+C:\WINDOWS\system32\RICHTX32.OCX=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\GAPI32.DLL=Yes
+C:\WINDOWS\system32\RCHTXJP.DLL=Yes
+C:\WINDOWS\system32\DBLIST32.OCX=Yes
+C:\WINDOWS\system32\DBLSTJP.DLL=Yes
+C:\WINDOWS\system32\MSCOMM32.OCX=Yes
+C:\WINDOWS\system32\MSCOMJP.DLL=Yes
+C:\WINDOWS\system32\MSFLXGRD.OCX=Yes
+C:\WINDOWS\system32\FLXGDJP.DLL=Yes
+C:\WINDOWS\system32\MSCOMCT2.OCX=Yes
+C:\WINDOWS\system32\MSCC2JP.DLL=Yes
+C:\WINDOWS\system32\COMCT332.OCX=Yes
+C:\WINDOWS\system32\CMCT3JP.DLL=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=Yes
+C:\WINDOWS\system32\MSCMCJP.DLL=Yes
+C:\WINDOWS\system32\MSCHRT20.OCX=Yes
+C:\WINDOWS\system32\MSCH2JP.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\WINDOWS\system32\STDFTJP.DLL=Yes
+C:\WINDOWS\system32\scrrun.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
+C:\WINDOWS\system32\scrrnjp.dll=Yes
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.8\JACKIN取扱説明書（ユーザーモード）Ver656.pdf=Yes
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\JACKIN.exe=Yes
+
+[Package|JACKIN SETUP|Configure Registry Files]
+Applicable=No
+
+[Package|JACKIN SETUP|Configure Remote Servers]
+Applicable=No
+
+[Package|JACKIN SETUP|Install Locations]
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.0.7\JACKIN.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6JP.DLL=$(WinSysPath)
+C:\Program Files\Common Files\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\scrrnjp.dll=$(WinSysPath)
+C:\WINDOWS\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGJP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTJP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\GAPI32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\RCHTXJP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DBLSTJP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMM32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMJP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDJP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2JP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\system32\CMCT3JP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCJP.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSCHRT20.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCH2JP.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.0.7\sample\サンプル.CRD=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.0.7\JACKIN取説Ver606＿20150610.pdf=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.0\JACKIN.exe=$(AppPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\system32\STDFTJP.DLL=$(WinSysPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.2\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.3\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\JACKIN取扱説明書.pdf=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\JACKIN取説Ver624＿20180219.pdf=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\Package用JKDATA\JKDATA.crd=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.5\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.6\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.7\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.8\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.9\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.0\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.1\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.2\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.3\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.4\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.5\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.6\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.7\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.8\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\取扱説明書\JACKIN取扱説明書（リプレックス草津）Ver638.pdf=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.9\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.0\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.1\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.2\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.3\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.4\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.5\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.6\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.7\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.8\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.9\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.0\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.1\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.2\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.3\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.4\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.5\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.6\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\取扱説明書\Ver6.5.6\JACKIN取扱説明書（ユーザーモード）Ver656.pdf=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.7\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.8\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.8\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.8\JACKIN取扱説明書（ユーザーモード）Ver656.pdf=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.9\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.0\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.1\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.2\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.3\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.4\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\JACKIN.exe=$(AppPath)
+
+[Package|JACKIN SETUP|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.0.7\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.0.7\sample\サンプル.CRD=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.0.7\JACKIN取説Ver606＿20150610.pdf=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.0\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.2\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.3\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\JACKIN取扱説明書.pdf=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\JACKIN取説Ver624＿20180219.pdf=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.4\Package用JKDATA\JKDATA.crd=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.5\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.6\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.7\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.8\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.2.9\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.0\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.1\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.2\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.3\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.4\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.5\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.6\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.7\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.8\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\取扱説明書\JACKIN取扱説明書（リプレックス草津）Ver638.pdf=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.3.9\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.0\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.1\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.2\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.3\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.4\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.5\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.6\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.7\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.8\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.4.9\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.0\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.1\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.2\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.3\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.4\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.5\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.6\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\取扱説明書\Ver6.5.6\JACKIN取扱説明書（ユーザーモード）Ver656.pdf=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.7\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN2013\PROGRAM\Ver6.5.8\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.8\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.8\JACKIN取扱説明書（ユーザーモード）Ver656.pdf=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.9\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.0\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.1\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.2\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.3\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.4\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\JACKIN.exe=No
+
+[Package|JACKIN SETUP|Distribution]
+Type=single
+Size=
+Title=JACKIN
+
+[Package|JACKIN SETUP|IconGroups]
+Group0=JACKIN
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|JACKIN SETUP|JACKIN]
+Icon1=JACKIN.exe
+Title1=JACKIN
+StartIn1=$(AppPath)
+Key1=Icon1
+Icon2=JACKIN取扱説明書（ユーザーモード）Ver656.pdf
+Title2=JACKIN取扱説明書
+StartIn2=$(AppPath)
+Key2=Icon4
+
+[Package|JACKIN SETUP|Package]
+PackageFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package
+ProjectFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5
+ServerSideCab=
+File1=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package\setup.exe
+File2=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package\Setup.Lst
+File3=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package\JACKIN.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
