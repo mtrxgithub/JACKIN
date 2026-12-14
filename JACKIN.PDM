@@ -4,7 +4,7 @@ Most Recent Package=JACKIN SETUP
 
 [Package|JACKIN SETUP|Root]
 SubWizProgID=PDWizard.SetupPkgSubWiz
-BuildFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package
+BuildFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\Package
 
 [Package|JACKIN SETUP|Configure DAO ISAMs]
 Applicable=Yes
@@ -90,7 +90,7 @@ C:\WINDOWS\system32\scrrun.dll=Yes
 C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
 C:\WINDOWS\system32\scrrnjp.dll=Yes
 C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.5.8\JACKIN取扱説明書（ユーザーモード）Ver656.pdf=Yes
-C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\JACKIN.exe=Yes
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\JACKIN.exe=Yes
 
 [Package|JACKIN SETUP|Configure Registry Files]
 Applicable=No
@@ -202,6 +202,7 @@ C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.2\JACKIN.e
 C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.3\JACKIN.exe=$(AppPath)
 C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.4\JACKIN.exe=$(AppPath)
 C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\JACKIN.exe=$(AppPath)
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\JACKIN.exe=$(AppPath)
 
 [Package|JACKIN SETUP|Configure Shared Files]
 Applicable=Yes
@@ -260,6 +261,7 @@ C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.2\JACKIN.e
 C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.3\JACKIN.exe=No
 C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.4\JACKIN.exe=No
 C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\JACKIN.exe=No
+C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\JACKIN.exe=No
 
 [Package|JACKIN SETUP|Distribution]
 Type=single
@@ -282,11 +284,11 @@ StartIn2=$(AppPath)
 Key2=Icon4
 
 [Package|JACKIN SETUP|Package]
-PackageFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package
-ProjectFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5
+PackageFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\Package
+ProjectFolder=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN
 ServerSideCab=
-File1=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package\setup.exe
-File2=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package\Setup.Lst
-File3=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.5\Package\JACKIN.CAB
+File1=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\Package\setup.exe
+File2=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\Package\Setup.Lst
+File3=C:\Documents and Settings\PRIME XP\My Documents\JACKIN\PROGRAM\Ver6.6.6\JACKIN\Package\JACKIN.CAB
 Handler1=PDWizard.FolderDplySubWiz
 Handler2=PDWizard.WebPostDplySubWiz

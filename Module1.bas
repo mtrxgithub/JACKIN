@@ -194,6 +194,15 @@ Attribute VB_Name = "Module1"
 '                         ﾛｰｶﾙﾎﾟｰﾄ：CommportBaud（従来のキー）　ﾓﾃﾞﾑ経由：CommportBaudModem　VPN経由：CommportBaudVpn
 '                         ※未設定の時は9600bps
 '                         通信ポートの設定画面のボーレートは、接続先ごとの選択欄に変更（従来のボーレートの枠は削除）
+'2026/12/11     VER666  ・履歴追加（XDPSIM VER3128対応）　※状況表示の表はコード+1の行に登録する
+'                         #define K_OK_SELF_NEWRES_TD     217 // 電話番号セルフ登録 新規入居確認「はい」（%TD送信）
+'                         #define K_SELF_NEWRES_NO        218 // 電話番号セルフ登録 新規入居確認「いいえ」
+'                         #define K_SELF_NEWRES_NOANS     219 // 電話番号セルフ登録 新規入居確認 無応答（20秒）
+'                         #define K_APP_BEFORECALL        220 // 通話前にアプリ解錠
+'                         #define K_APP_OPEN              221 // アプリ解錠
+'                         #define K_APP_ALREADY           222 // アプリ既に解錠
+'                         #define K_APP_TIMEOUT           223 // アプリタイムアウト
+'                         #define K_APP_ANOTHER           224 // アプリ室番号不一致
 Option Explicit         'AZUMA 追加 (VER638)
 
 '*************************************************************
@@ -241,7 +250,8 @@ Option Explicit         'AZUMA 追加 (VER638)
 'Public Const pubVerDate As String = "bf0c03"             'プログラムの更新日付を入力する　'AZUMA 追加 (VER660)
 'Public Const pubVerDate As String = "bf0i16"              'プログラムの更新日付を入力する　'AZUMA 追加 (VER663)
 'Public Const pubVerDate As String = "b00j26"              'プログラムの更新日付を入力する　'AZUMA 追加 (VER664)
-Public Const pubVerDate As String = "bfaa06"              'プログラムの更新日付を入力する　'AZUMA 追加 (VER665)
+'Public Const pubVerDate As String = "bfaa06"              'プログラムの更新日付を入力する　'AZUMA 追加 (VER665)
+Public Const pubVerDate As String = "bfab11"              'プログラムの更新日付を入力する　'AZUMA 追加 (VER666)
 'AZUMA 修正 START (VER624)
 'Public pubDEBUG 'デバッグ設定時はvbyes
 'AZUMA 修正 START (VER625)

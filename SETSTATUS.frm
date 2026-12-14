@@ -83,7 +83,8 @@ Attribute VB_Exposed = False
 'Private Const Row_Max As Long = 204  'AZUMA 追加  (VER660)     'AZUMA 削除  (VER661)
 'Private Const Row_Max As Long = 211  'AZUMA 追加  (VER661)     'AZUMA 削除  (VER663)
 'Private Const Row_Max As Long = 216  'AZUMA 追加  (VER663)     'AZUMA 削除  (VER665)
-Private Const Row_Max As Long = 217  'AZUMA 追加  (VER665)
+'Private Const Row_Max As Long = 217  'AZUMA 追加  (VER665)     'AZUMA 削除  (VER666)
+Private Const Row_Max As Long = 225  'AZUMA 追加  (VER666)
 'AZUMA 追加 END (VER607)
 
 '*************************************************************
@@ -883,6 +884,32 @@ Private Sub CMD_INIT_Click()
         Case 217
             strName = "SIM7600 ボーレート115200→9600切替"
        'AZUMA 追加 END (VER665)
+       'AZUMA 追加 START (VER666)
+'                        #define K_OK_SELF_NEWRES_TD    217 // 電話番号セルフ登録 新規入居確認「はい」（%TD送信）
+'                        #define K_SELF_NEWRES_NO       218 // 電話番号セルフ登録 新規入居確認「いいえ」
+'                        #define K_SELF_NEWRES_NOANS    219 // 電話番号セルフ登録 新規入居確認 無応答（20秒）
+'                        #define K_APP_BEFORECALL       220 // 通話前にアプリ解錠
+'                        #define K_APP_OPEN             221 // アプリ解錠
+'                        #define K_APP_ALREADY          222 // アプリ既に解錠
+'                        #define K_APP_TIMEOUT          223 // アプリタイムアウト
+'                        #define K_APP_ANOTHER          224 // アプリ室番号不一致
+        Case 218
+            strName = "セルフ登録 新規入居「はい」(%TD送信)"
+        Case 219
+            strName = "セルフ登録 新規入居「いいえ」"
+        Case 220
+            strName = "セルフ登録 新規入居 無応答"
+        Case 221
+            strName = "通話前にアプリ解錠"
+        Case 222
+            strName = "アプリ解錠"
+        Case 223
+            strName = "アプリ既に解錠"
+        Case 224
+            strName = "アプリタイムアウト"
+        Case 225
+            strName = "アプリ室番号不一致"
+       'AZUMA 追加 END (VER666)
         End Select
         grdStatus.TextMatrix(Y, 1) = strName
         grdStatus.Row = Y
